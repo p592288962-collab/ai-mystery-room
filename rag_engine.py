@@ -99,7 +99,7 @@ def call_gemini_api(
     api_key: str,
     system_prompt: str,
     user_prompt: str,
-    model: str = "gemini-2.5-flash",
+    model: str = "gemini-3.5-flash-lite",
     temperature: float = 0.2,
     timeout: int = 25,
 ) -> str:
@@ -126,7 +126,7 @@ def generate_choice_feedback(
     selected_index: int,
     evidence_items: List[Dict],
     api_key: str = "",
-    model: str = "gemini-2.5-flash",
+    model: str = "gemini-3.5-flash-lite",
 ) -> Tuple[str, bool]:
     """回傳 (解說文字, 是否真的呼叫了 LLM API)。"""
     is_correct = selected_index == question_obj["answer_index"]
@@ -170,7 +170,7 @@ def generate_freeform_answer(
     user_query: str,
     retrieved: List[Tuple[Dict, float]],
     api_key: str = "",
-    model: str = "gemini-2.5-flash",
+    model: str = "gemini-3.5-flash-lite",
 ) -> Tuple[str, bool]:
     """處理自由提問區，強化防幻覺回覆。"""
     top_score = retrieved[0][1] if retrieved else 0.0
