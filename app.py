@@ -285,7 +285,7 @@ with st.sidebar:
     st.markdown("### ⚙️ AI 模型設定")
     model_name = st.selectbox(
         "Gemini 模型",
-        ["gemini-2.5-flash", "gemini-2.0-flash"],
+        ["gemini-3.5-flash-lite"],
         index=0,
     )
     manual_key = st.text_input(
